@@ -57,7 +57,7 @@ public class VietNamFlagbyGPT extends JPanel {
     }
     private void drawStar(Graphics2D g, int centerX, int centerY, int outerRadius, int innerRadius, int numPoints) {
         double angle = Math.PI / numPoints;
-
+		//double angle = (36*Math.PI) / 180;
         Path2D star = new Path2D.Double();
         for (int i = 0; i < 2 * numPoints; i++) {
             double r = (i % 2 == 0) ? outerRadius : innerRadius;
@@ -86,3 +86,4 @@ public class VietNamFlagbyGPT extends JPanel {
 	}
 
 }
+
